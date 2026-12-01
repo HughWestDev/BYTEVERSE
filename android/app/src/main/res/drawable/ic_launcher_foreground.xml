@@ -5,43 +5,39 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- BYTEVERSE geometric B monogram -->
     <path
         android:fillColor="#A78BFA"
         android:fillType="evenOdd"
         android:pathData="
-            M30,22
-            H54
-            C68,22 76,30 76,41
-            C76,48 72,53 66,56
-            C74,59 79,65 79,74
-            C79,87 69,94 54,94
-            H30
+            M33,25
+            H53
+            C65,25 72,32 72,42
+            C72,48 68,53 63,55
+            C70,58 75,64 75,72
+            C75,83 66,89 53,89
+            H33
             Z
-
-            M43,34
+            M44,36
             V49
-            H54
-            C61,49 65,46 65,41
-            C65,36 61,34 54,34
+            H53
+            C59,49 62,46 62,42
+            C62,38 59,36 53,36
             Z
-
-            M43,61
-            V82
-            H55
-            C63,82 68,78 68,71
-            C68,64 63,61 55,61
+            M44,61
+            V78
+            H54
+            C61,78 64,75 64,70
+            C64,64 61,61 54,61
             Z" />
 
-    <!-- Silver highlight -->
     <path
         android:fillColor="#E9D5FF"
         android:pathData="
-            M30,22
-            H54
-            C62,22 68,25 72,30
-            C67,27 62,26 55,26
-            H34
+            M33,25
+            H53
+            C60,25 66,28 69,32
+            C64,29 59,29 53,29
+            H36
             Z" />
 
 </vector>
